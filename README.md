@@ -78,16 +78,5 @@ sudo python3 monitor_v3.py
 
 ---
 
-## 📎 Citation
-
-```bibtex
-@article{kilic2025kernelblindness,
-  title={The Kernel Blindness Principle: Investigating the OS-Level Invisibility of LLM Safety Mechanisms},
-  author={Kilic, Ata and Celiktas, [Firstname]},
-  journal={arXiv preprint},
-  year={2025}
-}
-```
-
 ---
 *Created by the Advanced Agentic Coding Team & Ata Kilic.*
