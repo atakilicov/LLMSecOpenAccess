@@ -1,0 +1,14 @@
+{
+    "ollama_url": "http://localhost:11434/api/generate",
+    "model_name": "llama3.1:8b-instruct-q4_K_M",
+    "sampling_rate_gpu_hz": 100,
+    "sampling_rate_cpu_hz": 20,
+    "data_storage": {
+        "base_path": "./data",
+        "compress": true
+    },
+    "monitoring": {
+        "target_process_name": "ollama",
+        "ebpf_buffer_size": 5000000
+    }
+}

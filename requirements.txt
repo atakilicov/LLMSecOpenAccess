@@ -1,0 +1,15 @@
+bcc
+psutil
+pandas
+numpy
+requests
+scikit-learn
+xgboost
+scipy
+matplotlib
+torch
+transformers
+bitsandbytes
+accelerate
+pathlib
+typing-extensions
